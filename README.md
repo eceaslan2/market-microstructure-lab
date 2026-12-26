@@ -1,5 +1,7 @@
 # Market Microstructure Lab
 
+**Development recorded since:** 26 December 2026 · **Public repository created:** 26 December 2026 · **Status:** Research prototype
+
 **Research prototype · Python · Synthetic market simulation**
 
 **Question:** Can inventory-skewed quotes reduce the inventory exposure of a market maker, and does that translate into better P&L once fees and adverse selection increase?
